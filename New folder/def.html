@@ -1,0 +1,1501 @@
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="csrf-token" content="DfB09HiH05oJfQy76AFY5wNKurdRAq7RBmFVUVti">
+        <meta name="google-site-verification" content="NWQX2w6XEEbfBFA4Wk-8vMK02XQVGhLJb0HG8ugXXmE" />
+        <title>VESIT</title>
+        <link rel="manifest" href="https://vesit.ves.ac.in/manifest.json">
+        <link rel="stylesheet" href="https://vesit.ves.ac.in/css/app.css">
+        <link rel="stylesheet" href="https://vesit.ves.ac.in/css/slick.css">
+        <link rel="stylesheet" href="https://vesit.ves.ac.in/css/slick-theme.css">
+        <script src="https://vesit.ves.ac.in/js/app.js"></script>
+        <script src="https://vesit.ves.ac.in/js/jquery.min.js"></script>
+        <script src="https://vesit.ves.ac.in/js/jquery-migrate.min.js"></script>
+        <script src="https://vesit.ves.ac.in/js/slick.min.js"></script>
+        <script src="https://vesit.ves.ac.in/js/lazyload.min.js"></script>
+       <script src="https://vesit.ves.ac.in/js/autoscroll.js"></script>
+        <link rel="icon" type="image/png" href="https://vesit.ves.ac.in/logo.png">
+        <style>
+            .vesitcalendar{
+                width: 100%;
+                height: 40rem;
+            }
+            @media  only screen and (max-width: 600px){
+                .vesitcalendar{
+                    width: 100%;
+                    height: 20rem;
+                }
+            }
+
+  /* .form-control{
+      width:70%;
+  } */
+        </style>
+        <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    </head>
+    <body class= "myClass">
+      
+        <style>
+.dispheadermob {
+    width: 16rem;
+}
+
+@media  only screen and (max-width: 600px) {
+    .topnavphone {
+        /*display: none;*/
+    }
+
+    .dispheadermob {
+        width: 16rem;
+        padding: 5%;
+    }
+}
+.bta {
+            background-image: url("https://vesit.ves.ac.in/storage/resize-16821547711898197120ariia.jpg");
+            background-size: 100px;
+            background-size: contain;
+
+            background-position: center;
+       }
+</style>
+<div class="vesitheader bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light justify-content-between nav flex-row-reverse flex-lg-row"
+        style="padding-top:0.1px;padding-bottom:0.1px;">
+        
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#topnav" aria-controls="topnav"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="" style="padding-left: 0.5%;" href="/"> <img src="https://vesit.ves.ac.in/navbar2024nobackground.png" class="dispheadermob"
+                alt=""></a>
+        <div class="collapse navbar-collapse" id="topnav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold"
+                        href="/admission/microsite">Admission</a></li>
+                        <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="https://vesit.ves.ac.in/storage\Vivekanand Education Socitey.pdf">Autonomy</a></li>
+                <li class="nav-link m-auto dropdown">
+                    <a class="nav-link bg-light text-primary dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Know Your College
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item bg-light text-primary" href="/monthlynewsletter">Newsletters and
+                            Magazines</a>
+                        <a class="dropdown-item bg-light text-primary" href="/facilities">Facilities</a>
+                        <a class="dropdown-item bg-light text-primary" href="/media_video_viewall">Gallery</a>
+                        <a class="dropdown-item bg-light text-primary" href="/posts">Blog</a>
+                        <a class="dropdown-item bg-light text-primary" href="/otherdisclosures"> Other Disclosures  </a>
+                    </div>
+                </li>
+
+<!-- Naac drop down-->
+                <li class="nav-link m-auto dropdown">
+                    <a class="nav-link bg-light text-primary dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        NAAC
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item bg-light text-primary" href="/aqar">AQAR</a>
+                        <a class="dropdown-item bg-light text-primary" href="/naac">IQAC</a>
+                        <a class="dropdown-item bg-light text-primary" href="/naac-ssr">NAAC SSR Cycle 1</a>
+
+                    </div>
+                </li>
+
+                <!--<li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/naac">NAAC</a></li>-->
+                <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/NBA">NBA</a></li>
+                <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/nirf">NIRF</a></li>
+                <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/aicte-letters">AICTE</a>
+                </li>
+                <!-- <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/iqac">IQAC</a></li> -->
+                <!-- <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold"
+                        href="https://drive.google.com/file/d/1-qpawBAsAOkIvfGP6CAFPApyonIZ9eYD/view"
+                        target="_blank">ARIIA</a></li> -->
+                <!-- <li class="nav-link m-auto dropdown">
+                    <a class="nav-link bg-light text-primary dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        ARIIA
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item bg-light text-primary" href="https://vesit.ves.ac.in/storage/ARIIA _ Atal Ranking of Institutions on Innovation Achievements Report.pdf">ARIIA 2022</a>
+                    </div>
+                </li> -->
+
+                <li class=" m-auto"><a class="btn p-0 m-0 bg-light text-primary fw-bold" href="https://vesit.ves.ac.in/storage/ARIIA%20_%20Atal%20Ranking%20of%20Institutions%20on%20Innovation%20Achievements%20Report.pdf"><img class="img-fluid" src="https://vesit.ves.ac.in/storage/resize-16821547711898197120ariia.jpg" style="
+    background-size: cover; background-repeat: no-repeat;" ></img></a></li>
+
+
+                <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/prme">PRME</a></li>
+                <li class="nav-link m-auto"><a class="bg-light text-primary fw-bold" href="/mhrd/nep">MHRD
+                        Initiative</a></li>
+
+                <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/fra">FRA</a></li>
+
+                <!--  -->
+                <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold"
+                        href="/contact">Contact&nbsp;Us</a></li>
+                        
+                <li class="nav-link m-auto"><a class="btn btn-success fw-bold" style="display: inline-block;" href="/website_tour/index.htm"><b>Virtual
+                            Tour</b></a></li>
+                <!-- <li class="nav-link m-auto"><a class="p-2 bg-light text-primary fw-bold" href="/codeofconduct">Code &nbsp;of Conduct </a></li> -->
+            </ul>
+        </div>
+    </nav>
+</div>
+
+        
+        <style>
+    .megamenu {
+        position: static;
+        overflow: hidden;
+    }
+
+    @media (max-width: 991px) {
+        .megamenu .dropdown-menu {
+            overflow: auto;
+            max-height: 85vh;
+            align-items: flex-start;
+        }
+
+        ::-webkit-scrollbar {
+            width: 0px;
+            /* Remove scrollbar space */
+            background: transparent;
+            /* Optional: just make scrollbar invisible */
+        }
+
+        .navbar-toggler-icon {
+            width: 25px;
+            height: 25px;
+        }
+
+    }
+
+    .megamenu .dropdown-menu {
+        background: none;
+        border: none;
+        width: 100%;
+    }
+
+    .mycolor {
+        background-color: #163866;
+        color: whitesmoke;
+    }
+
+    form {
+        margin-top: 5%;
+        position: relative;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        transition: all 1s;
+        width: 50px;
+        height: 50px;
+        background: white;
+        box-sizing: border-box;
+        border-radius: 25px;
+        border: 4px solid white;
+        padding: 5px;
+    }
+
+    input {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        ;
+        height: 42.5px;
+        line-height: 30px;
+        outline: 0;
+        border: 0;
+        display: none;
+        font-size: 1em;
+        border-radius: 20px;
+        padding: 0 20px;
+    }
+
+    .fa {
+        box-sizing: border-box;
+        padding: 10px;
+        width: 42.5px;
+        height: 42.5px;
+        position: absolute;
+        top: 0;
+        right: 0;
+        border-radius: 50%;
+        color: #07051a;
+        text-align: center;
+        font-size: 1.2em;
+        transition: all 1s;
+    }
+
+    form:hover {
+        width: 300px;
+        cursor: pointer;
+    }
+
+    form:hover input {
+        display: block;
+    }
+
+    form:hover .fa {
+        background: #07051a;
+        color: white;
+    }
+
+    /* Hover effect added for Navbar */
+    .navbar-nav .nav-item.dropdown:hover .dropdown-menu,
+    .navbar-nav .nav-item.dropdown.show .dropdown-menu {
+        display: block;
+    }
+</style>
+<nav class="navbar navbar-expand-md navbar-dark vesitnavcolor mt-1" style="padding-top:0.0em;padding-bottom:0.0em">
+    
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo03"
+        aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarTogglerDemo03">
+        <ul class="navbar-nav nav mr-auto mt-2 mt-lg-0" style="overflow: hidden;">
+            
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1">About</a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-10 col-xl-11">
+                                <div class="p-4">
+                                    <div class="row">
+                                        <div class="col-lg-3 mb-4">
+                                            <h6 class="font-weight-bold">About</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled ">
+                                                <li class="nav-item p-2"><a href="/about-us" class=" text-light"
+                                                        style="text-decoration:none;">About Us</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/vision-mission" class=" text-light "
+                                                        style="text-decoration:none;">Vision & Mission</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/institutional-distinctiveness"
+                                                        class=" text-light " style="text-decoration:none;">Institutional
+                                                        Distinctiveness</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/best-practices" class=" text-light"
+                                                        style="text-decoration:none;">Best Practices</a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-3 mb-4">
+                                            <h6 class="font-weight-bold">Committees</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled ">
+
+                                                <li class="nav-item p-2"><a href="/governing-body" class=" text-light "
+                                                        style="text-decoration:none;">Governing Body</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/institute-advisory-board"
+                                                        class=" text-light" style="text-decoration:none;">Institute
+                                                        Advisory Board (IAB)</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/college-development-committee"
+                                                        class=" text-light" style="text-decoration:none;">College
+                                                        Development Committee (CDC)</a>
+                                                </li>
+
+
+
+                                            </ul>
+
+                                        </div>
+                                        <div class="col-lg-3 mb-4">
+
+                                            <h6 class="font-weight-bold">Other Committees</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled ">
+                                                <li class="nav-item p-2"><a href="/department-advisory-board"
+                                                        class=" text-light" style="text-decoration:none;">Dept Advisory
+                                                        Board</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/committees" class=" text-light "
+                                                        style="text-decoration:none;">Statuatory & Working
+                                                        Committees</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/administrative-staffs"
+                                                        class=" text-light "
+                                                        style="text-decoration:none;">Administrative Staffs</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-3 mb-4">
+                                            <h6 class="font-weight-bold">Affiliation Letters</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled ">
+
+
+                                                <li class="nav-item p-2"><a href="/aicte-letters" class=" text-light"
+                                                        style="text-decoration:none;">AICTE Letters</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/mu-letters" class=" text-light"
+                                                        style="text-decoration:none;">MU Affiliation Letters</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"><span>Academics</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-10 col-xl-11">
+                                <div class="p-4">
+                                    <div class="row">
+                                        <div class="col-lg-3 mb-4">
+                                            <h6 class="font-weight-bold">Undergraduate</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item"><a href="/departments/ecs/hod_desk"
+                                                        class="nav-link text-small text-light pb-0">Electronics &
+                                                        Computer Science</a></li>
+                                                <li class="nav-item"><a href="/departments/cmpn/hod_desk"
+                                                        class="nav-link text-small text-light pb-0 ">Computer</a></li>
+                                                <li class="nav-item"><a href="/departments/ra/hod_desk"
+                                                        class="nav-link text-small text-light pb-0">Automation &
+                                                        Robotics</a></li>
+                                                <li class="nav-item"><a href="/departments/extc/hod_desk"
+                                                        class="nav-link text-small text-light pb-0 ">Electronics and
+                                                        Telecommunication</a></li>
+                                                <li class="nav-item"><a href="/departments/it/hod_desk"
+                                                        class="nav-link text-small text-light pb-0 ">Information
+                                                        Technology</a></li>
+                                                <li class="nav-item"><a href="/departments/DSAI/hod_desk"
+                                                        class="nav-link text-small text-light pb-0 ">AI and Data
+                                                        Science</a></li>
+                                                <li class="nav-item"><a href="/departments/hums/hod_desk"
+                                                        class="nav-link text-small text-light pb-0 ">Humanities and
+                                                        Applied Sciences(FE)</a></li>
+                                                <li class="nav-item"><a href="/departments/etrx/hod_desk"
+                                                        class="nav-link text-small text-light pb-0">Electronics</a>
+                                                </li>
+                                                <li class="nav-item"><a href="/departments/inst/hod_desk"
+                                                        class="nav-link text-small text-light pb-0 ">Instrumentation</a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-3 mb-4">
+                                            <h6 class="font-weight-bold">Postgraduate</h6>
+                                            <hr style="border-color:white">
+                                            <a style="text-decoration:none;;color:white"><strong>Master of
+                                                    Technology</strong></a>
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item">
+                                                    <ul class=" list-unstyled">
+                                                        <!-- <li class="nav-item"><a href="/departments/pginst/hod_desk"
+                                                                class="nav-link text-small text-light pb-0 ">-
+                                                                Instrumentation and Control</a></li> -->
+                                                        <li class="nav-item"><a href="/departments/pgextc/hod_desk"
+                                                                class="nav-link text-small text-light pb-0 ">-
+                                                                VLSI and Embedded Systems</a></li>
+                                                        <li class="nav-item"><a href="/departments/pginft/hod_desk"
+                                                                class="nav-link text-small text-light pb-0 ">-
+                                                                Information Technology</a></li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                            <br>
+                                            <a href="/departments/mca/hod_desk"
+                                                style="text-decoration:none;;color:white"><strong>Master of
+                                                    Computer Applications</strong></a>
+                                        </div>
+                                        <div class="col-lg-3 mb-4">
+                                            <h6 class="font-weight-bold ">Ph.D</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item">
+                                                    <ul class=" list-unstyled">
+                                                    <li class="nav-item"><a href="/departments/DoctorofPhilosophy/Extc/overview" class="nav-link text-small text-light pb-0 ">-
+                                                            Electronics Engineering</a></li>
+                                                    <li class="nav-item"><a href="/departments/DoctorofPhilosophy/Cs/overview" class="nav-link text-small text-light pb-0 ">-
+                                                            Computer Engineering</a></li>
+                                                    <li class="nav-item"><a href="/departments/DoctorofPhilosophy/Inft/overview" class="nav-link text-small text-light pb-0 ">-
+                                                            Information Technology</a></li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                            <!-- <ul class="list-unstyled">
+                                                <li class="nav-item"><a
+                                                        href="https://vesit.ves.ac.in/storage/phd/Ph.D. Admission- Extension Notice till 15 December 2023.pdf"
+                                                        class="nav-link text-small text-light pb-0">NOTICE FOR
+                                                        EXTENSION OF PH.D ADMISSION 2023-24</a></li>
+
+                                                <li class="nav-item"><a
+                                                        href="https://vesit.ves.ac.in/storage/Ph.D-Selection-Report_2019-20.pdf"
+                                                        class="nav-link text-small text-light pb-0">Ph.D Selection
+                                                        Report 19-20</a></li>
+                                                <li class="nav-item"><a href="/phdAD"
+                                                        class="nav-link text-small text-light pb-0">
+                                                        PhD_Ad& Ordinance</a></li>
+
+                                                <li class="nav-item"><a
+                                                        href="https://vesit.ves.ac.in/storage/announcement/Ph.D Advertisement 2024-25.pdf"
+                                                        class="nav-link text-small text-light pb-0 ">Admission
+                                                        Advertisement</a></li>
+                                                <li class="nav-item"><a
+                                                        href="https://vesit.ves.ac.in/storage/Annex-I-VCD_2414-of-18-11-2010.pdf"
+                                                        class="nav-link text-small text-light pb-0 ">Annexure - I</a>
+                                                </li>
+                                                <li class="nav-item"><a
+                                                        href="https://vesit.ves.ac.in/storage/Annex-II-Circular-No.-UG-441-of-2005.pdf"
+                                                        class="nav-link text-small text-light pb-0 ">Annexure - II</a>
+                                                </li>
+                                                <li class="nav-item"><a target="_blank"
+                                                        href="https://vesit.ves.ac.in/storage/PHD-S.O.P.-Flowchart.pdf"
+                                                        class="nav-link text-small text-light pb-0 ">Ph.D. S.O.P
+                                                        Flow</a>
+                                                </li>
+                                                <li class="nav-item"><a target="_blank"
+                                                        href="https://vesit.ves.ac.in/storage/Ph.D_New ordinance 2018_21112019.pdf"
+                                                        class="nav-link text-small text-light pb-0 ">New Thesis
+                                                        Circular</a></li>
+                                            </ul> -->
+                                        </div>
+                                        <div class="col-lg-3 mb-4">
+                                            <h6 class="font-weight-bold ">Faculty</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item p-2"><a href="/faculty/etrx" class="  text-light"
+                                                        style="text-decoration:none;">Faculty Profile</a></li>
+                                                <li class="nav-item p-2"><a
+                                                        href="https://vesit.ves.ac.in/storage/faculty/Staff__Handbook.pdf"
+                                                        class="  text-light  " style="text-decoration:none;"
+                                                        target="_blank">Faculty Handbook</a></li>
+                                                <li class="nav-item"><a href="/fdp-sttp"
+                                                        class="nav-link text-small text-light pb-0 ">FDP and STTP</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/faculty-awards-and-achievements"
+                                                        class="text-light" style="text-decoration:none;">Faculty
+                                                        Achievements</a></li>
+                                                <li class="nav-item p-2"><a href="https://vesit.ves.ac.in/storage/faculty/rules/API- PBAS Proforma New.docx"
+                                                        class="text-light" style="text-decoration:none;">API-PBAS
+                                                        form</a></li>
+                                                <li class="nav-item p-2"><a href="https://vesit.ves.ac.in/storage/faculty/rules/MU CONCOL teaching RULES  dt 11-01-2021 VII pay.pdf"
+                                                        class="text-light" style="text-decoration:none;">MU Concol
+                                                        2021 Rule</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                
+
+
+
+
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"><span>Student's
+                        Corner</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-10 col-xl-11">
+                                <div class="p-4">
+                                    <div class="row">
+                                        <div class="col-lg-4 mb-4">
+                                            <h6 class="font-weight-bold">Activities</h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled ">
+                                                <li class="nav-item p-2"><a
+                                                        href="/student_corner/professional_activity"
+                                                        class=" text-light" style="text-decoration:none;">Professional
+                                                        Societies</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/student_corner/extra_curricular"
+                                                        class=" text-light  "
+                                                        style="text-decoration:none;">Extra-Curricular
+                                                        Activities</a></li>
+                                                <li class="nav-item p-2"><a href="/students_corner/co_curricular"
+                                                        class=" text-light "
+                                                        style="text-decoration:none;">Co-curricular
+                                                        Activities</a></li>
+                                                <li class="nav-item p-2"><a href="/student_corner/vrc"
+                                                        class=" text-light " style="text-decoration:none;">VESIT
+                                                        Renaissance Cell (VRC)</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/lbs" class=" text-light"
+                                                        style="text-decoration:none;">Looking Beyond Syllabus (LBS)</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/student_corner/esp"
+                                                        class=" text-light" style="text-decoration:none;">Exclusive
+                                                        Scholar Program (ESP)</a></li>
+                                                <li class="nav-item p-2"><a href="https://ves.ac.in/veslarc/"
+                                                        class=" text-light" style="text-decoration:none;"
+                                                        target="_blank">Holistic Counselling - VESLARC</a></li>
+                                                <li class="nav-item"><a href="/tinkerer"
+                                                        class="nav-link text-small text-light pb-0 ">
+                                                        Tinkerer's Lab</a></li>
+
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-4 mb-4 ">
+                                            <h6 class="font-weight-bold">Higher Studies and Counselling </h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled">
+                                                <!-- <li class="nav-item p-2"><a href="/students_corner/unnatbharat"
+                                                        class=" text-light " style="text-decoration:none;">Unnat Bharat
+                                                        Abhiyan Cell</a></li>
+                                                <li class="nav-item p-2"><a href="/student_corner/grievance"
+                                                        class=" text-light" style="text-decoration:none;">Grievance
+                                                        Redressal Cell</a></li>
+
+                                                <li class="nav-item p-2"><a
+                                                        href="http://vesitadmissions.ves.ac.in/admissionForms/ica/index.php/login"
+                                                        class=" text-light " style="text-decoration:none;">Internal
+                                                        College Admission</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a
+                                                        href="storage/students_corner/Student_Handbook.pdf"
+                                                        class=" text-light  " style="text-decoration:none;"
+                                                        target="_blank">Student
+                                                        Handbook</a></li> -->
+                                                <li class="nav-item p-2"><a href="/additional_courses/nptel"
+                                                        class=" text-light  " style="text-decoration:none;">Add On
+                                                        Courses</a></li>
+                                                <li class="nav-item p-2"><a href="/CBASE" class=" text-light  "
+                                                        style="text-decoration:none;">Capacity Building and Skill
+                                                        Enhancement</a></li>
+                                                <li class="nav-item p-2"><a
+                                                        style="text-decoration:none;;color:white"><strong>Higher Study
+                                                            Courses</strong></a></li>
+                                                <ul class="list-unstyled">
+                                                    <li class="nav-item">
+                                                        <ul class=" list-unstyled px-4" style="list-style-type:'-'">
+                                                            <li class="nav-item p-2"><a
+                                                                    href="/GATE_TUTORING/about-gate-exam"
+                                                                    class="nav-link text-small text-light pb-0 ">
+                                                                    VESIT GATE Tutoring </a></li>
+                                                            <li class="nav-item p-2"><a href="/student_corner/upsc"
+                                                                    class="nav-link text-small text-light pb-0 ">
+                                                                    Union Public Service Commission
+                                                                    (UPSC)</a></li>
+
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                                <li class="nav-item p-2"><a style="text-decoration:none;"
+                                                        class=" text-light  "
+                                                        href="/student_corner/mentor-mentee"><strong>Mentor
+                                                            Mentee</strong></a></li>
+                                                <li class="nav-item p-2"><a style="text-decoration:none;"
+                                                        class=" text-light  "
+                                                        href="/grievance"><strong>Grievance</strong></a></li>
+                                            </ul>
+
+                                        </div>
+                                        <div class="col-lg-4 mb-4 ">
+                                            <h6 class="font-weight-bold">Student Support </h6>
+                                            <hr style="border-color:white">
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item p-2"><a
+                                                        href="storage/students_corner/Student__Handbook.pdf"
+                                                        class=" text-light  " style="text-decoration:none;"
+                                                        target="_blank">Student Handbook</a></li>
+
+                                                <li class="nav-item p-2"><a
+                                                        href="https://vesitrail.ves.ac.in/index.php/authenticate"
+                                                        class=" text-light" target="blank"
+                                                        style="text-decoration:none;">Apply for Railway Pass</a></li>
+
+                                                <li class="nav-item p-2"><a href="/student_corner/scholarship"
+                                                        class=" text-light "
+                                                        style="text-decoration:none;">Scholarship</a></li>
+                                                <li class="nav-item p-2"><a href="/internships"
+                                                        class="text-light">Internships - VRC</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/student_corner/grievance"
+                                                        class=" text-light" style="text-decoration:none;">Grievance
+                                                        Redressal Cell</a></li>
+
+                                                <li class="nav-item p-2"><a href="/committees#antiragging"
+                                                        target="_blank" class=" text-light"
+                                                        style="text-decoration:none;">Anti Ragging / Disciplinary
+                                                        Committee</a></li>
+                                                <li class="nav-item p-2"><a href="/ICT" class=" text-light"
+                                                        style="text-decoration:none;">ICT Support</a></li>
+                                                <li class="nav-item p-2"><a
+                                                        href="http://vesitadmissions.ves.ac.in/admissionForms/ica/index.php/login"
+                                                        class=" text-light " style="text-decoration:none;">Internal
+                                                        College Admission</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="https://www.vesitsc.ves.ac.in/"
+                                                        class=" text-light " style="text-decoration:none;">VESIT
+                                                        Students Club - Under AICTE SPICE</a>
+                                                </li>
+                                                <!-- <li class="nav-item p-2"><a href="/industrialvisit" class=" text-light"
+                                                        style="text-decoration:none;">Industrial Visit</a></li>
+
+
+                                                <li class="nav-item p-2"><a
+                                                        href="http://www.vesitrail.ves.ac.in/index.php/authenticate"
+                                                        class=" text-light" target="blank"
+                                                        style="text-decoration:none;">Apply for Railway Pass</a></li> -->
+
+
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"><span>Infrastructure</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-10 col-xl-11">
+                                <div class="p-4">
+                                    <div class="row">
+                                        <div class="col-lg-3 mb-4">
+                                            <ul class="list-unstyled ">
+                                                <li class="nav-item p-2"><a href="/amphitheater" class=" text-light"
+                                                        style="text-decoration:none;">Amphitheater</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/auditorium" class=" text-light  "
+                                                        style="text-decoration:none;">Auditorium</a></li>
+                                                <!--   <li class="nav-item p-2"><a href="/infras_photos"
+                                                        class=" text-light  "
+                                                        style="text-decoration:none;">Infra Gallery</a></li> -->
+                                                <li class="nav-item p-2"><a href="/sports" class=" text-light "
+                                                        style="text-decoration:none;">Sports</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-3 mb-4 ">
+                                            <ul class="list-unstyled">
+
+                                                <li class="nav-item p-2"><a href="/labs" class=" text-light "
+                                                        style="text-decoration:none;">Laboratory</a></li>
+                                                <li class="nav-item p-2"><a href="/library" class=" text-light "
+                                                        style="text-decoration:none;">Library</a></li>
+                                                <li class="nav-item p-2"><a href="/hostel" class=" text-light"
+                                                        style="text-decoration:none;">Hostel</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-3 mb-4 ">
+                                            <ul class="list-unstyled">
+
+                                                <li class="nav-item p-2"><a href="/canteen" class=" text-light"
+                                                        style="text-decoration:none;">Canteen</a></li>
+                                                <li class="nav-item p-2"><a href="/languagelab" class=" text-light"
+                                                        style="text-decoration:none;">Language Lab</a></li>
+
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <style>
+                .sub-menu {
+                    position: absolute;
+                    top: 70px;
+                    left: 0;
+                    line-height: 40px;
+                    background: #3E8DA8;
+                    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+                    border-radius: 0 0 4px 4px;
+                    display: none;
+                    z-index: 2;
+                }
+
+                .sub-menu li {
+                    padding: 0 22px;
+                    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                }
+
+                .sub-menu a {
+                    color: #fff;
+                    font-size: 15px;
+                    font-weight: 500;
+                }
+
+                .nav-item .sub-menu .result-sub-menu {
+                    position: absolute;
+                    top: 0;
+                    left: 100%;
+                    border-radius: 0 4px 4px 4px;
+                    z-index: 1;
+                    transition: width 0.5s;
+                    background: #204a84;
+                    /* Ensure this matches the parent background */
+                    color: white;
+                    display: none;
+
+                }
+
+                .nav-item .dropdown-submenu:hover .sub-menu,
+                .nav-item .dropdown-submenu.show .sub-menu {
+                    display: block;
+                }
+
+                .nav-item .sub-menu:hover .result-sub-menu,
+                .nav-item .sub-menu.show .result-sub-menu {
+                    display: block;
+                }
+            </style>
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"
+                    onclick="a()"><span>Examination</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container" style="width:18%;margin-left:29%;">
+                        <div class=" mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-12 col-xl-12" style="padding-bottom: 2%;">
+
+                                <ul class="list-unstyled ">
+                                    <li class="nav-item p-2"><a href="/important-notices" class=" text-light"
+                                            style="text-decoration:none;">Notice</a>
+                                    </li>
+                                    <li class="nav-item p-2"><a href="/rulesRegulation" class=" text-light "
+                                            style="text-decoration:none;">Rules And Regulation
+                                        </a>
+                                    </li>
+                                    <li class="nav-item p-2"><a href="#" class=" text-light "
+                                            style="text-decoration:none;">Important Dates
+                                        </a>
+                                    </li>
+                                    <li class="nav-item p-2 dropdown-submenu"> <a class=" text-light "
+                                            style="text-decoration:none;"><span>Result</span></a>
+                                        <span> <i class="fa fa-caret-right" style="color:white; padding-top:62%;"
+                                                aria-hidden="true"></i></span>
+                                        <div class="sub-menu" style="width:18%;margin-left:75%;margin-top:18%;">
+                                            <div class=" mycolor rounded-0 m-0 shadow-sm">
+
+                                                <ul class="result-sub-menu list-unstyled">
+                                                    <li><a href="/result-ug" class=" text-light "
+                                                            style="text-decoration:none;">UG</a></li>
+                                                    <li><a href="/result-pg" class=" text-light "
+                                                            style="text-decoration:none;">PG</a></li>
+                                                    <li><a href="/result-pg" class=" text-light "
+                                                            style="text-decoration:none;">Phd</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                    </li>
+
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"><span>Placement</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-10 col-xl-11">
+                                <div class="p-4">
+                                    <div class="row">
+                                        <div class="col-lg-4 mb-4">
+                                            <ul class="list-unstyled ">
+                                                <li class="nav-item p-2"><a href="/placements/rules"
+                                                        class=" text-light" style="text-decoration:none;">Placement
+                                                        Rules</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/placements/team"
+                                                        class=" text-light " style="text-decoration:none;">Placement
+                                                        Team</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-4 mb-4">
+                                            <ul class="list-unstyled ">
+                                                <li class="nav-item p-2"><a href="/placements/procedure"
+                                                        class=" text-light" style="text-decoration:none;">Placement
+                                                        Process</a>
+                                                </li>
+                                                <!-- <li class="nav-item p-2"><a href="/placements/placed_students"
+                                                        class=" text-light" style="text-decoration:none;">Placed
+                                                        Students</a>
+                                                </li> -->
+                                                <li class="nav-item p-2"><a href="/placements/statistics"
+                                                        class=" text-light" style="text-decoration:none;">Placement
+                                                        Statistics</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-4 mb-4">
+                                            <ul class="list-unstyled ">
+
+                                                <li class="nav-item p-2"><a href="https://vesittpc.ves.ac.in/"
+                                                        class=" text-light " style="text-decoration:none;">For More
+                                                        Details</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"><span>Research &
+                        Innovation</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-12 col-xl-12">
+                                <div class="p-4">
+                                    <div class="row">
+                                        <div class="col-lg-6 ">
+
+                                            <h6 class="font-weight-bold ">Research and Development
+                                            </h6>
+                                            <hr style="border-color:white">
+                                            <!-- <a href="/rnd/RnD_Head_Speaks" class="list-unstyled nav-item nav-link text-light">Research&nbsp;and&nbsp;Development&nbsp;cell</a> -->
+                                            <div class="row">
+                                                <div class="col-lg-6 mb-4">
+                                                    <ul class="list-unstyled">
+                                                        <li class="nav-item p-2"><strong>R&D Cell</strong></li>
+                                                        <li class="nav-item">
+                                                            <ul class=" list-unstyled">
+                                                                <li class="nav-item"><a href="/rnd/RnD_Head_Speaks"
+                                                                        class="nav-link text-small text-light pb-0 ml-2 mt-0">-
+                                                                        Head
+                                                                        Speaks</a></li>
+                                                                <li class="nav-item"><a href="/rnd/motto"
+                                                                        class="nav-link text-small text-light ml-2">-
+                                                                        Motto</a></li>
+
+                                                            </ul>
+                                                        </li>
+
+
+                                                        <li class="nav-item p-2"><strong>Research Forum</strong></li>
+                                                        <ul class=" list-unstyled">
+                                                            <li class="nav-item "><a href="/research-forum"
+                                                                    class="nav-link text-small text-light  ml-2"
+                                                                    style="text-decoration:none;"> - Research Forum
+                                                                    Activities</a></li>
+                                                            <li class="nav-item"><a href="/research-facilities"
+                                                                    class="nav-link text-small text-light ml-2">-
+                                                                    Research Facilities</a></li>
+
+                                                        </ul>
+
+
+                                                        <li class="nav-item p-2 mt-1"><strong>Grants</strong></li>
+                                                        <ul class=" list-unstyled">
+                                                            <li class="nav-item "><a href="/rnd/grant-agency"
+                                                                    class="nav-link text-small text-light  ml-2"
+                                                                    style="text-decoration:none;"> - Grant / Funding
+                                                                    Agencies</a></li>
+                                                            <li class="nav-item"><a href="/grants"
+                                                                    class="nav-link text-small text-light ml-2">-
+                                                                    Grant List</a></li>
+
+                                                        </ul>
+
+
+
+
+                                                    </ul>
+                                                </div>
+                                                <div class="col-lg-6 ">
+                                                    <ul class=" list-unstyled">
+
+                                                        <ul class=" list-unstyled">
+                                                            <li class="nav-item"><a href="/rnd/projects"
+                                                                    class="nav-link text-light">Projects</a></li>
+                                                            <li class="nav-item"><a href="/publications"
+                                                                    class="nav-link text-small text-light pb-0 ">
+                                                                    Publications</a>
+                                                            </li>
+                                                            <li class="nav-item"><a href="/rnd/patents"
+                                                                    class="nav-link text-small text-light pb-0 ">Patents</a>
+                                                            </li>
+                                                            <li class="nav-item"><a href="/mou"
+                                                                    class="nav-link text-small text-light pb-0 ">MOU's</a>
+                                                            </li>
+                                                            <li class="nav-item"><a href="/internships"
+                                                                    class="nav-link text-small text-light pb-0 ">Internships</a>
+                                                            </li>
+                                                            <li class="nav-item"><a href="/industryVisits"
+                                                                    class="nav-link text-small text-light pb-0 ">Industry
+                                                                    Visits</a>
+                                                            </li>
+                                                            <li class="nav-item"><a href="/rnd/PhD-Scholars"
+                                                                    class="nav-link text-small text-light pb-0 ">Ph.D
+                                                                    Scholars</a>
+                                                            </li>
+                                                            <li class="nav-item"><a href="/rnd/faq"
+                                                                    class="nav-link text-small text-light pb-0 ">FAQ</a>
+                                                            </li>
+                                                        </ul>
+
+
+
+                                                        <!-- <li class="nav-item"><a href="/rnd/motto"
+                                                        class="nav-link text-small text-light pb-0 ">- Motto</a></li>
+                                                <li class="nav-item"><a href="/rnd/projects"
+                                                        class="nav-link text-small text-light pb-0 ">- Projects</a></li>
+
+                                                <li class="nav-item"><a href="/rnd/patents"
+                                                        class="nav-link text-small text-light pb-0 ">- Patents</a></li>
+
+                                                <li class="nav-item"><a href="/rnd/PhD-Scholars"
+                                                        class="nav-link text-small text-light pb-0 ">- Ph.D
+                                                        Scholars</a>
+                                                </li> -->
+
+
+                                                    </ul>
+                                                </div>
+                                            </div>
+
+                                            
+                                            
+                                            
+
+
+                                            
+
+
+                                            <!-- <ul class="list-unstyled">
+                                                <li class="nav-item">
+                                                    <ul class=" list-unstyled">
+                                                        <li class="nav-item"><a href="/mou"
+                                                                class="nav-link text-small text-light pb-0 ">- MOUs</a>
+                                                        </li>
+                                                        <li class="nav-item"><a href="/internships"
+                                                                class="nav-link text-small text-light pb-0 ">-
+                                                                Internships</a></li>
+                                                        <li class="nav-item"><a href="/research-forum"
+                                                                class="nav-link text-small text-light pb-0 ">-
+                                                                Research
+                                                                Forum & Activities</a></li>
+                                                        <li class="nav-item"><a href="/rnd/faq"
+                                                                class="nav-link text-small text-light pb-0 ">- FAQ</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                            </ul> -->
+
+                                            
+                                        </div>
+                                        <div class="col-lg-6 ">
+                                            <h6 class="font-weight-bold ">Innovation and Startup Cell </h6>
+                                            <hr style="border-color:white">
+                                            <div class="row">
+                                                <div class="col-lg-6 ">
+                                                    <ul class="list-unstyled">
+                                                        <li class="nav-item">
+                                                            <ul class=" list-unstyled">
+                                                                <li class="nav-item p-2"><strong>VESIT-IIC</strong>
+                                                                </li>
+                                                                <ul class=" list-unstyled px-4"
+                                                                    style="list-style-type:'-'">
+
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-small text-light"
+                                                                            href="/iic">Institution's Innovation
+                                                                            Council</a>
+                                                                    </li>
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-small text-light"
+                                                                            href="/research-inovation-smartindia">
+                                                                            Smart
+                                                                            India Hackathon (SIH)</a>
+                                                                    </li>
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-small text-light"
+                                                                            href="/lbs">Looking
+                                                                            Beyond Syllabus (LBS)</a>
+                                                                    </li>
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-small text-light"
+                                                                            href="/e-yantra">eYantra</a>
+                                                                    </li>
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-small text-light"
+                                                                            href="/tinkerer">Tinkerer's Lab</a>
+                                                                    </li>
+
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-small text-light"
+                                                                            href="/code-cell">CodeCell (Tinkerer's of
+                                                                            Computer Department)</a>
+                                                                    </li>
+
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-small text-light"
+                                                                            href="/student_corner/vrc">Vesit
+                                                                            Renaissance
+                                                                            Cell (VRC)</a>
+                                                                    </li>
+
+                                                                </ul>
+
+                                                                
+
+                                                            </ul>
+                                                        </li>
+                                                    </ul>
+                                                    <br>
+
+                                                </div>
+                                                <div class="col-lg-6 ">
+                                                    <ul class=" list-unstyled">
+                                                        <ul class=" list-unstyled">
+                                                            <li class="nav-item p-2"><strong>National Innovation and
+                                                                    Startup Policy (NISP)</strong>
+                                                            </li>
+                                                            <ul class=" list-unstyled px-4"
+                                                                style="list-style-type:'-'">
+
+
+                                                                <li class="nav-item">
+                                                                    <a class="nav-link text-small text-light "
+                                                                        href="/nisp">NISP
+                                                                        Ministry of Education Document </a>
+                                                                </li>
+                                                                <li class="nav-item">
+                                                                    <a class="nav-link text-small text-light"
+                                                                        href="/msp">Maharashtra Startup Policy</a>
+                                                                </li>
+                                                                <li class="nav-item">
+                                                                    <a class="nav-link text-small text-light"
+                                                                        href="/visp">VESIT Innovation & Startup
+                                                                        Policy</a>
+                                                                </li>
+
+
+                                                            </ul>
+                                                            <li class="nav-item">
+                                                                <a href="/preincubation"
+                                                                    class="nav-link text-small text-light pb-0 ">
+                                                                    Pre Incubation Center</a>
+                                                            </li>
+
+                                                            <li class="nav-item"><a href="/ecell"
+                                                                    class="nav-link text-small text-light pb-0 ">
+                                                                    E-Cell</a></li>
+                                                            <li class="nav-item"><a href="http://www.ipindia.nic.in/"
+                                                                    target="_blank"
+                                                                    class="nav-link text-small text-light pb-0 ">
+                                                                    Intellectual Property Rights</a></li>
+
+                                                            <li class="nav-item"> <a
+                                                                    class="nav-link text-small text-light pb-0"
+                                                                    target="_blank"
+                                                                    href="https://habit-ves.netlify.app/">HABIT
+                                                                    Incubation Center</a> </li>
+
+
+                                                        </ul>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            </li>
+
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"><span>Alumni</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-10 col-xl-11">
+                                <div class="p-4">
+                                    <div class="row">
+                                        <div class="col-lg-4 mb-4">
+                                            <ul class="list-unstyled ">
+                                                <li class="nav-item p-2"><a
+                                                        href="https://vesit.ves.ac.in/storage/B.E.-Leaving-Transfer-Certificate-Application-Form.pdf"
+                                                        class=" text-light" style="text-decoration:none;">Leaving
+                                                        Certificate</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/alumni-transcript"
+                                                        class=" text-light"
+                                                        style="text-decoration:none;">Transcript</a>
+                                                </li>
+                                                <li class="nav-item p-2"><a href="/alumni/clearanceform"
+                                                        class=" text-light " style="text-decoration:none;">Clearance
+                                                        Form</a></li>
+
+                                            </ul>
+                                        </div>
+
+                                        <div class="col-lg-4 mb-4 ">
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item p-2"><a href="/alumni-speaks"
+                                                        class=" text-light " style="text-decoration:none;">Alumni
+                                                        Speaks</a></li>
+                                                <li class="nav-item p-2"><a href="/alumni-events" class=" text-light"
+                                                        style="text-decoration:none;">Alumni Events</a></li>
+                                                <li class="nav-item p-2"><a href="/convocation" class=" text-light"
+                                                        style="text-decoration:none;">Convocation</a></li>
+
+                                            </ul>
+                                        </div>
+
+                                        <div class="col-lg-4 mb-4 ">
+                                            <ul class="list-unstyled">
+
+                                                <li class="nav-item p-2"><a href="http://alumnivesit.ves.ac.in/"
+                                                        class=" text-light" style="text-decoration:none;">Vesit-Alumni
+                                                        Association</a></li>
+                                                <li class="nav-item p-2"><a href="/alumni/vreach" target="_blank"
+                                                        class=" text-light" style="text-decoration:none;">VReach</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-4 mb-4 ">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+
+            <li class="nav-item dropdown megamenu px-1">
+                <a id="megamneu" href="" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+                    class="nav-link dropdown-toggle font-weight-bold text-light py-2 pl-0 pr-1"><span>Extension
+                        Activities</span></a>
+                <div aria-labelledby="megamneu" class="dropdown-menu border-0 p-0 m-0">
+                    <div class="container">
+                        <div class="row mycolor rounded-0 m-0 shadow-sm">
+                            <div class="col-lg-10 col-xl-11">
+                                <div class="p-4">
+                                    <div class="row justify-content-md-center">
+                                        <div class="col-lg-6 mb-4">
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item"><a href="/student_corner/SORT"
+                                                        class="nav-link text-small text-light pb-0">Social
+                                                        Responsibilty Team (SoRT)</a>
+                                                    <ul class="list-unstyled">
+                                                        <li class="nav-item">
+                                                            <ul class=" list-unstyled">
+                                                                
+                                                                <li class="nav-item"><a href="/donationdrive"
+                                                                        class="nav-link text-small text-light pb-0 ">-
+                                                                        Donation Drive</a></li>
+                                                                <li class="nav-item"><a href="/blooddonation"
+                                                                        class="nav-link text-small text-light pb-0 ">-
+                                                                        Blood Donation</a></li>
+                                                                <li class="nav-item"><a href="/cleanlinessdrive"
+                                                                        class="nav-link text-small text-light pb-0 ">-
+                                                                        Cleanliness Drive</a></li>
+                                                            </ul>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-lg-6 mb-4">
+                                            <ul class="list-unstyled">
+                                                <li class="nav-item"><a href="/students_corner/unnatbharat"
+                                                        class="nav-link text-small text-light pb-0 ">Unnat Bharat
+                                                        Abhiyan Cell</a></li>
+                                                <li class="nav-item"><a href="/swachh-bharat"
+                                                        class="nav-link text-small text-light pb-0 ">Swachh Bharat
+                                                        Abhiyan</a></li>
+                                                <li class="nav-item"><a href="/yoga-day"
+                                                        class="nav-link text-small text-light pb-0 ">Yoga Day</a></li>
+                                                <li class="nav-item"><a href="/EBSB"
+                                                        class="nav-link text-small text-light pb-0 ">Ek Bharat Shrestha
+                                                        Bharat Report </a></li>
+                                                <li class="nav-item"><a href="/fe-induction"
+                                                        class="nav-link text-small text-light pb-0 ">FE Induction</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+
+            <li class="nav-item px-1">
+                <a href="/feedback/student-feedback"
+                    class="font-weight-bold nav-link text-light py-2 pl-0 pr-1">Feedback
+                    Forms</a>
+            </li>
+            <li class="nav-item px-1">
+                <a href="/career" class="font-weight-bold nav-link text-light py-2 pl-0 pr-1">Careers@VESIT</a>
+
+
+            </li>
+
+            <li class="nav-item px-1">
+                <a href="/calendar" type="button"
+                    class="nav-link font-weight-bold text-light py-2 pl-0 pr-1">Academic
+                    Calender </a>
+            </li>
+
+
+        </ul>
+    </div>
+    <!--Search box-->
+    <div class="float-right" id="searchToggle">
+        <div class="searchData">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+            <form role="search" method="get" action="/search" style="margin-top: 50px">
+                <input type="search" placeholder="Search here ..." value="" id="search" name="search"
+                    title="Search for:">
+                <i class="fa fa-search" aria-hidden="true"></i>
+                <input type="hidden" name="page" id="page" value="1">
+            </form>
+
+        </div>
+
+
+    </div>
+</nav>
+<script>
+    document.querySelectorAll('.dropdown-submenu').forEach(function(element) {
+        element.addEventListener('mouseenter', function() {
+            this.querySelector('.result-sub-menu').style.display = 'block';
+        });
+        element.addEventListener('mouseleave', function() {
+            this.querySelector('.result-sub-menu').style.display = 'none';
+        });
+    });
+</script>
+                
+        <h2 class="d-inline m-4">Principal's Desk 2025</h2>
+<hr>
+<div class="row entry-content mx-auto">
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="IMG_20250401_010744.jpg" alt="" class="img-fluid">
+            <div class="card-body">
+                <h4><p class="card-text font-weight-bold"> BINOY Chhatwani</p></h4>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-8">
+        <p>
+            <div class="text-justify mr-3">                
+                <p>As VESIT celebrates its Ruby Jubilee in this academic year 2024-25, the core values of academic excellence, holistic growth, innovation, social responsibility, and unwavering commitment to integrity continue to guide its mission of developing well-rounded individuals. The Ruby Jubilee celebrations were officially launched with a grand inauguration on 8th July 2025, presided over by Dr. Vinod Mohitkar, Director of Technical Education, Maharashtra State.</p>
+
+<p>This year is also significant for our parent society, Vivekanand Education Society, as it marks the birth centenary of late Shri. Hashu Advani, the visionary founder of VES. The year 2025-26 will be dedicated&nbsp;to celebrating his 100 years of inspiration,&nbsp;legacy, and vision. The centenary celebrations began with a Satyanarayan Pooja conducted at the VESIT amphitheatre on 22nd February 2025 and followed by weeklong activities conducted at VES level. Maharashtra Chief Minister Shri. Devendra Fadnavis graced the grand centenary celebrations and honored the extra ordinary legacy of Hashuji with the launch of a coffee table book, highlighting his contributions to society and his lasting impact on education and public service.&nbsp;</p>
+
+<p>As part of the Hashu Advani Centenary Celebrations (HACC), VESIT hosted a weeklong symposium titled TAS &ndash; Technological Advancements for Sustainability. This included expert lectures, workshops on emerging technologies, and a hackathon, followed by a Ph.D. colloquium. Mrs. Lekha Memon, IT Sustainability Lead at Tata Consultancy Services, delivered the keynote address, discussing IT sustainability trends and solutions. Other prominent speakers included Mr. Rajesh Sahasrabudhdhe, who spoke on Quantum Machine Learning, and Dr. Deepak Patkar, who explored the role of Medical AI in transforming diagnostics and patient care.&nbsp;</p>
+
+<p>The symposium also featured discussions on energy, AI, and sustainable innovation, with presentations from global experts such as Dr. C.V. Prasad Rao and Dr. Sasikumar M. The workshop on integrating MATLAB with UAVs for real-world impact was a major highlight. Additionally, the Ph.D. Colloquium, jointly organized by VESIT and the Mumbai University IDEAS Foundation Incubation Centre, provided a platform for research scholars to showcase their work.&nbsp;</p>
+
+<p>The intercollegiate hackathon, part of TAS, received significant attention, with 43,000 impressions on the Unstop platform and participation of 390 software teams and 51 hardware teams from colleges across Maharashtra. The hackathon, focused on sustainability, was a remarkable success with 181 students from 60 engineering colleges participating in the final 30-hour round.&nbsp;</p>
+
+<p>VESIT also hosted an E-Summit on entrepreneurship, inaugurated by Mr. Ram Kunchur, ExHead of Product Innovation at Digi Yatra Foundation. The event brought together industry leaders, alumni, and budding entrepreneurs to exchange ideas and inspire one another.&nbsp;</p>
+
+<p>The year was also marked by various achievements. The VESIT student chapter of the International Society of Automation (ISA) received three awards, including the Best Faculty Advisor award for our faculty Mr. Gopalkrishnan Narayanan. Our students, Mr. Atishkar Singh and Mr. Rashid Sarang, were recognized with ISA Best Student Awards for their contributions to technical events. We also take pride in Ms. Drushti Nagarkar, who represented India in the International Automation Games held in Canada.&nbsp;</p>
+
+<p>VESIT&rsquo;s Artificial Intelligence and Data Science department received a research grant of Rs. 4 lakhs for a project on &ldquo;Digital Innovations for Zero Hunger&rdquo; and another Rs. 5 Lakhs startup grant from NASSCOM. Additionally, two of VESIT&rsquo;s teams secured 1st place in the Smart India Hackathon 2024, each winning a cash prize of Rs. 1 lakh.&nbsp;</p>
+
+<p>Our students also excelled in sports and literary events. Ms. Kamya Gupta, an ECS student, represented Maharashtra at the Viksit Bharat Young Leader&rsquo;s Dialogue in Delhi. Ms. Preetika Khilnaney, a second-year computer student, was declared the best speaker at the Hindustan Times Centennial Debate. Our NSS students made remarkable achievements, including qualification for the recent edition of State Youth Parliament, and Mr. Amogh Khatavkar&rsquo;s, second-place finish at the district level.&nbsp;</p>
+
+<p>Furthermore, Ms. Shrushti Urankar, a second-year Automation and Robotics student, was selected for the Maharashtra State Republic Day Camp, and Mr. Anish Godse, a final-year student, represented VESIT in the West Zone Inter-University Chess Tournament.&nbsp;</p>
+
+<p>We are also immensely proud of Dr. Pooja Kundu, our NSS faculty coordinator, who was selected as the Contingent Leader for the NSS National Adventure Camp 2024, where she completed an extraordinary 80 km trek, reaching 10,000 feet.&nbsp;</p>
+
+<p>As we look forward to India&rsquo;s 100 years of independence, VESIT is committed to driving transformative change through research collaborations and technological advancements. In this centenary year of our founder, VESIT takes a solemn pledge to carry forward Hashu Advani&rsquo;s vision, ensuring that VESIT continues to be a beacon of hope, learning, and innovation.</p>
+            </div>
+        </p>
+    </div>
+</div><!-- .entry-content -->
+
+        <div class="modal fade" id="exampleModalCenter1" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLongTitle">Academic Calendar</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;bgcolor=%23ffffff&amp;ctz=Asia%2FKolkata&amp;showTitle=0&amp;showNav=1&amp;showDate=1&amp;showPrint=0&amp;showTabs=0&amp;showCalendars=1&amp;showTz=0&amp;src=dmVzaXQud2Vic2l0ZUB2ZXMuYWMuaW4&amp;src=ZW4uaW5kaWFuI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&amp;color=%2322AA99" style="border-width:0" class="vesitcalendar" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button type="button" id="toTop" style="height:38px;width:43px;position:fixed; bottom: 119px; right: 20px; z-index:10000;" class="btn btn-success font-weight-bold"><i class="fa fa-angle-double-up fa-lg"></i></button>
+        <footer class="footer vesitfooter" style="padding-top: 2%; padding-bottom: 2%;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="row">
+                    <div class="col-md-9">
+                        <span class="font-weight-bold">
+                                Address: <br>
+                                Hashu Advani Memorial Complex, Collector's Colony<br>Chembur, Mumbai, Maharashtra 400074
+                        </span>
+                        <br>
+                    </div>
+                </div>
+                <div class="row">
+                </div>
+            </div>
+            <div class="col-md-3">
+                <h5>Useful Links</h5>
+                <ul class="list-unstyled">
+                    <li><a target = "_blank" href="https://vesit.ves.ac.in/storage/RTI Information.pdf">RTI Information</a></li>
+                    <li><a target = "_blank" href="/nirf">NIRF</a></li>
+                    <li><a target = "_blank" href="https://ndl.iitkgp.ac.in/">NDL</a></li>
+                    <li><a target = "_blank" href="https://swayam.gov.in/">NPTEL Swayam</a></li>
+                    
+                    <li><a target = "_blank" href="/sitemap">Sitemap</a></li>
+                <li><a target = "_blank" href="https://vesit.ves.ac.in/storage/Website Disclaimer.pdf">Website Disclaimer Policy</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5>Related Links</h5>
+                <ul class="list-unstyled">
+                    <li><a target = "_blank" href="http://www.dtemaharashtra.gov.in/index.html">DTE Maharashtra</a></li>
+                    
+                    <li><a target = "_blank" href="https://www.aicte-india.org/feedback/index.php">AICTE Students and Faculty Feedback</a></li>
+                    <li><a target = "_blank" href="https://vesit.ves.ac.in/storage/VESIT MANDATORY DISCLOSURE for 21-22.pdf">Mandatory Disclosure</a></li>
+                    <li><a target = "_blank" href="/directory">Directory</a></li>
+                    <li><a target = "_blank" href="https://mu.ac.in/">Mumbai University</a></li>
+                    <li><a target = "_blank" href="/government-initiative">Government Initiatives</a><li>
+                    <li><a target = "_blank" href="https://www.aicte-india.org/">AICTE</a><li>
+                </ul>
+            </div>
+            <div class="col-md-2">
+                <h5>Social Links</h5>
+                <ul class="list-unstyled">
+                    
+                    <li><a target = "_blank" href="https://www.facebook.com/vesinstituteoftech/">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+                        </svg>
+                        &nbsp;
+                        Facebook
+                    </a></li>
+                    <li><a target = "_blank" href="https://twitter.com/vesitedu">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+                            <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+                        </svg>
+                        &nbsp;
+                        Twitter</a></li>
+                    <li><a target = "_blank" href="https://www.instagram.com/vesitedu/">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+                        </svg>
+                        &nbsp;
+                        Instagram
+                    </a></li>
+                    <li><a target = "_blank" href="https://www.youtube.com/channel/UCSztaAQdtzmlb05IedHf9Vg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
+                            <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.007 2.007 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.007 2.007 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31.4 31.4 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.007 2.007 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A99.788 99.788 0 0 1 7.858 2h.193zM6.4 5.209v4.818l4.157-2.408L6.4 5.209z"/>
+                        </svg>
+                        &nbsp;
+                        YouTube
+                    </a></li>
+                    <li><a target = "_blank" href="https://www.linkedin.com/company/ves-institute-of-technology/">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+                            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+                        </svg>
+                        &nbsp;
+                        LinkedIn
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="vesitcopyright text-center">
+    <span class="font-weight-bold">Developed and Maintained by<a href="/websiteTeam"> Website Team</a>(Faculty & Students)<br>&copy;2021 Vivekanand Education Society. All Rights Reserved</span>
+</div>
+        <script>
+
+
+            $(function(){
+                var scroll = $(window).scrollTop();
+                if(scroll == 0){
+                    $("#toTop").hide();
+                }
+                $("#toTop").on("click",function () {
+                    $("html, body").animate({scrollTop: 0}, 500);
+                });
+                $(window).scroll(function (event) {
+                    var scroll = $(window).scrollTop();
+                    if(scroll == 0){
+                        $("#toTop").fadeOut();
+                    }
+                    else{
+                        $("#toTop").fadeIn();
+                    }
+                });
+                var temp = "";
+                var path = window.location.pathname;
+                var paths = path.split("/");
+                for(let i=0;i<paths.length;i++){
+                    temp+=paths[i]+"/";
+                    if(temp === "/"){
+                        continue;
+                    }
+                    $("#breadcrumbs").append('<li class="breadcrumb-item"><a class="text-capitalize" href="'+temp+'">'+paths[i]+'</a></li>');
+                }
+            });
+        </script>
+    </body>
+</html>
